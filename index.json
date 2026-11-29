@@ -85,6 +85,26 @@
             "nadena.dev.ndmf": ">=1.14.4 <2.0.0"
           },
           "zipSHA256": "74ae78cbdc31c4120c9c7c0edc1b310eb72080a1f39e9e20228ae6f2f6b57d78"
+        },
+        "1.0.7": {
+          "name": "com.umi-no-yamaneko.amami-instruments",
+          "displayName": "Amami Instruments",
+          "version": "1.0.7",
+          "unity": "2022.3",
+          "description": "VRChat avatar instrument setup and build tools.",
+          "author": {
+            "name": "umi-no-yamaneko",
+            "email": "umi-no-yamaneko@users.noreply.github.com",
+            "url": "https://github.com/umi-no-yamaneko"
+          },
+          "license": "Apache-2.0",
+          "vpmDependencies": {
+            "com.vrchat.avatars": "3.10.x",
+            "nadena.dev.modular-avatar": ">=1.18.1 <2.0.0",
+            "nadena.dev.ndmf": ">=1.14.4 <2.0.0"
+          },
+          "url": "https://vpm.umi-no-yamaneko.jp/AmamiInstruments/Packages/com.umi-no-yamaneko.amami-instruments-1.0.7.zip",
+          "zipSHA256": "ad95c0afd61cfed0ef23adc6924ec74b07e5516caad7e166e7ab443f83d034aa"
         }
       }
     }
